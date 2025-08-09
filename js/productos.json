@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "nombre": "Smartphone Pro X",
+        "descripcion": "El último modelo con cámara de 108MP y procesador ultrarrápido.",
+        "precio": 980000.00,
+        "imagen": "https://images.pexels.com/photos/719399/pexels-photo-719399.jpeg"
+    },
+    {
+        "id": 2,
+        "nombre": "Laptop Ultra Delgado",
+        "descripcion": "Ideal para trabajo y estudio, con 16GB de RAM y SSD de 512GB.",
+        "precio": 1200000.00,
+        "imagen": "https://images.pexels.com/photos/7974/pexels-photo.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Auriculares Bluetooth Premium",
+        "descripcion": "Sonido de alta fidelidad y cancelación de ruido activa.",
+        "precio": 220000.00,
+        "imagen": "https://images.pexels.com/photos/5269760/pexels-photo-5269760.jpeg"
+    },
+    {
+        "id": 4,
+        "nombre": "Smartwatch Deportivo",
+        "descripcion": "Monitor de ritmo cardíaco, GPS y resistencia al agua.",
+        "precio": 180000.00,
+        "imagen": "https://images.pexels.com/photos/1080745/pexels-photo-1080745.jpeg"
+    },
+    {
+        "id": 5,
+        "nombre": "Televisor 4K 55''",
+        "descripcion": "Experiencia visual inmersiva con colores vibrantes.",
+        "precio": 980000.00,
+        "imagen": "https://images.pexels.com/photos/5490302/pexels-photo-5490302.jpeg"
+    },
+    {
+        "id": 6,
+        "nombre": "Cámara Mirrorless Profesional",
+        "descripcion": "Captura cada momento con una calidad de imagenn excepcional.",
+        "precio": 750000.00,
+        "imagen": "https://images.pexels.com/photos/33037156/pexels-photo-33037156.jpeg"
+    },
+    {
+        "id": 7,
+        "nombre": "Drone con Cámara 4K",
+        "descripcion": "Ideal para filmaciones aéreas y fotografía de paisajes.",
+        "precio": 650000.00,
+        "imagen": "https://images.pexels.com/photos/30114841/pexels-photo-30114841.jpeg"
+    },
+    {
+        "id": 8,
+        "nombre": "Consola de Videojuegos Next-Gen",
+        "descripcion": "Gráficos impresionantes y carga ultra rápida.",
+        "precio": 499000.00,
+        "imagen": "https://images.pexels.com/photos/16776031/pexels-photo-16776031.jpeg"
+    },
+    {
+        "id": 9,
+        "nombre": "Altavoz Inteligente",
+        "descripcion": "Controla tu hogar con la voz y disfruta de música de calidad.",
+        "precio": 100000.00,
+        "imagen": "https://images.pexels.com/photos/1072851/pexels-photo-1072851.jpeg"
+    },
+    {
+        "id": 10,
+        "nombre": "Router Wi-Fi 6 de Alta Velocidad",
+        "descripcion": "Conexión a internet ultrarrápida para toda tu casa.",
+        "precio": 120000.00,
+        "imagen": "https://images.pexels.com/photos/32698507/pexels-photo-32698507.jpeg"
+    }
+]

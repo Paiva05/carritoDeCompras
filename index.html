@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroShop - Tu Tienda Online</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="./js/utilidades.js" defer></script>
+    <script src="./js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>ElectroShop</h1>
+        <nav>
+            <button id="ver-carrito-btn" class="car-button">
+                <span class="car-icon">🛒</span> 
+                <span class="car-text">Ver Carrito</span> 
+                (<span id="car-contador">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="section-productos" class="productos-grid">
+            <h2>Nuestros Productos</h2>
+            <div id="container-productos"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 ElectroShop. Todos los derechos reservados.</p>
+    </footer>
+
+    <div id="car-modal" class="modal">
+        <div class="contenido-modal">
+            <span class="cerrar-modal">&times;</span>
+            <h2>Tu Carrito de Compras</h2>
+            <p id="mensaje-car-vacio" class="vacio">El carrito está vacío.</p>
+            <div id="car-items-container">
+                <!-- Aquí se renderizarán los ítems del carrito -->
+            </div>
+            <div class="total-car">
+                <p>Total: $<span id="car-total">0.00</span></p>
+            </div>
+            <div class="car-acciones">
+                <button id="vaciar-car-btn" class="button button-danger">Vaciar Carrito</button>
+                <button id="finalizar-btn" class="button button-primary">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
